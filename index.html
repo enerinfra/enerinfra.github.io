@@ -333,6 +333,9 @@ body{letter-spacing:-.005em}
 .tl2>div{overflow:visible!important;box-shadow:var(--shadow-sm);border-radius:20px}
 .tl2>div .d{white-space:nowrap}
 </style>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/polish.css">
+<script src="js/polish.js" defer></script>
 </head>
 <body>
 
@@ -357,14 +360,19 @@ body{letter-spacing:-.005em}
 </header>
 
 <!-- ============ 메인: 생활 이미지 ============ -->
-<section class="scene" id="life">
-  <div class="wrap">
-    <div class="scene-head rv">
+<section class="hl" id="life">
+  <div class="hl-grid">
+    <div class="hl-copy">
       <div class="kick" data-t="lfk">EVERYDAY</div>
       <h2 data-t="lfh"></h2>
       <p data-t="lfp"></p>
+      <div class="hl-cta">
+        <a href="product.html" class="btn btn-primary"><span data-t="c1">자세히 보기</span><span class="arr" aria-hidden="true">→</span></a>
+        <a href="contact.html" class="btn btn-line" data-t="c2">문의하기</a>
+      </div>
+      <ul class="hl-tags"><li data-t="tg1"></li><li data-t="tg2"></li><li data-t="tg3"></li></ul>
     </div>
-    <figure class="life rv"><img src="img/life_family.jpg" width="1305" height="860" loading="eager" fetchpriority="high" alt="POWERBOARD"></figure>
+    <figure class="hl-media"><img id="hlImg" src="img/life_family.jpg" width="1305" height="860" loading="eager" fetchpriority="high" alt="POWERBOARD"></figure>
   </div>
 </section>
 
@@ -404,18 +412,66 @@ body{letter-spacing:-.005em}
       <h2 data-t="s1h"></h2>
       <p data-t="s1p"></p>
     </div>
-    <div class="visual steps rv">
+    <div class="visual steps rv stagger">
       <div class="step">
-        <svg viewBox="0 0 120 120" fill="none" stroke="#14346E" stroke-width="2.5" stroke-linecap="round"><rect x="22" y="18" width="76" height="84" rx="6" fill="#F5F6F8"/><rect x="34" y="30" width="52" height="12" rx="2"/><path d="M60 62v22M50 74l10 10 10-10" stroke="#F2A31B"/></svg>
-        <div class="n">STEP 1</div><h3 data-t="st1h"></h3><p data-t="st1p"></p>
+        <div class="media"><svg viewBox="0 0 240 170" fill="none" aria-hidden="true">
+          <defs><linearGradient id="cvA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCFAF5"/><stop offset="1" stop-color="#EEE6D6"/></linearGradient>
+          <marker id="arA" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F2A31B"/></marker></defs>
+          <rect x="44" y="50" width="124" height="104" rx="10" fill="#E6EAF1" stroke="#C6CEDA" stroke-width="1.5"/>
+          <rect x="56" y="96" width="100" height="4" rx="2" fill="#C6CEDA"/>
+          <g stroke="#C3CBD6" stroke-width="1.2" fill="#fff">
+            <rect x="58" y="66" width="13" height="44" rx="2"/><rect x="74" y="66" width="13" height="44" rx="2"/><rect x="90" y="66" width="13" height="44" rx="2"/>
+            <rect x="106" y="66" width="13" height="44" rx="2"/><rect x="122" y="66" width="13" height="44" rx="2"/><rect x="138" y="66" width="13" height="44" rx="2"/>
+          </g>
+          <g><rect x="61" y="74" width="7" height="11" rx="1.5" fill="#F2A31B"/><rect x="77" y="74" width="7" height="11" rx="1.5" fill="#F2A31B"/><rect x="93" y="74" width="7" height="11" rx="1.5" fill="#B7BEC8"/>
+            <rect x="109" y="74" width="7" height="11" rx="1.5" fill="#F2A31B"/><rect x="125" y="74" width="7" height="11" rx="1.5" fill="#F2A31B"/><rect x="141" y="74" width="7" height="11" rx="1.5" fill="#B7BEC8"/></g>
+          <g stroke="#9DA8B8" stroke-width="2" stroke-linecap="round"><path d="M64.5 110v34M80.5 110v34M112.5 110v34M128.5 110v34"/></g>
+          <ellipse cx="176" cy="116" rx="48" ry="7" fill="#0E1B33" opacity=".07"/>
+          <g transform="rotate(-9 172 58)">
+            <rect x="118" y="14" width="108" height="90" rx="9" fill="url(#cvA)" stroke="#D6CBB5" stroke-width="1.5"/>
+            <rect x="134" y="30" width="76" height="42" rx="4" fill="#fff" fill-opacity=".55" stroke="#D6CBB5"/>
+            <circle cx="126" cy="22" r="2.6" fill="#CFC3AB"/><circle cx="218" cy="22" r="2.6" fill="#CFC3AB"/><circle cx="126" cy="96" r="2.6" fill="#CFC3AB"/><circle cx="218" cy="96" r="2.6" fill="#CFC3AB"/>
+          </g>
+          <path d="M92 40C96 24 106 16 116 13" stroke="#F2A31B" stroke-width="3" stroke-linecap="round" marker-end="url(#arA)"/>
+          <g transform="translate(28 30)"><circle r="5" fill="#E4DBC9" stroke="#C2B69E"/><path d="M-2.6 0h5.2M0-2.6v5.2" stroke="#A89A7E" stroke-width="1.3" stroke-linecap="round"/></g>
+          <g transform="translate(44 18)"><circle r="4" fill="#E4DBC9" stroke="#C2B69E"/><path d="M-2 0h4M0-2v4" stroke="#A89A7E" stroke-width="1.2" stroke-linecap="round"/></g>
+        </svg></div>
+        <div class="body"><div class="n">STEP 1</div><h3 data-t="st1h"></h3><p data-t="st1p"></p></div>
       </div>
       <div class="step">
-        <svg viewBox="0 0 120 120" fill="none" stroke="#14346E" stroke-width="2.5" stroke-linecap="round"><path d="M30 60a30 30 0 1 1 60 0" /><path d="M30 60a30 30 0 0 0 60 0" stroke="#F2A31B" stroke-dasharray="4 5"/><circle cx="60" cy="60" r="7" fill="#F5F6F8"/><path d="M60 16V30M60 90v14"/></svg>
-        <div class="n">STEP 2</div><h3 data-t="st2h"></h3><p data-t="st2p"></p>
+        <div class="media"><svg viewBox="0 0 240 170" fill="none" aria-hidden="true">
+          <defs><marker id="arB" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F2A31B"/></marker></defs>
+          <rect x="40" y="10" width="160" height="58" rx="10" fill="#E6EAF1" stroke="#C6CEDA" stroke-width="1.5"/>
+          <rect x="62" y="20" width="34" height="40" rx="4" fill="#fff" stroke="#C3CBD6" stroke-width="1.2"/><rect x="72" y="28" width="14" height="13" rx="2" fill="#F2A31B"/>
+          <rect x="140" y="20" width="34" height="40" rx="4" fill="#fff" stroke="#C3CBD6" stroke-width="1.2"/><rect x="150" y="28" width="14" height="13" rx="2" fill="#F2A31B"/>
+          <path d="M79 60v104M157 60v104" stroke="#2B4A7E" stroke-width="5" stroke-linecap="round"/>
+          <g opacity=".55"><circle cx="79" cy="102" r="14" stroke="#14346E" stroke-width="7"/><rect x="92" y="91" width="20" height="22" rx="5" fill="#14346E"/><rect x="96" y="100" width="12" height="3" rx="1.5" fill="#F2A31B"/>
+            <path d="M112 102c12 0 12 40 18 62" stroke="#14346E" stroke-width="3" stroke-linecap="round"/></g>
+          <circle cx="157" cy="114" r="14" stroke="#14346E" stroke-width="7" stroke-dasharray="64 24" transform="rotate(-80 157 114)"/>
+          <rect x="170" y="103" width="20" height="22" rx="5" fill="#14346E"/><rect x="174" y="112" width="12" height="3" rx="1.5" fill="#F2A31B"/>
+          <path d="M190 114c12 0 14 30 20 50" stroke="#14346E" stroke-width="3" stroke-linecap="round"/>
+          <path d="M176 84c8 6 9 14 4 21" stroke="#F2A31B" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="3 4" marker-end="url(#arB)"/>
+                  </svg></div>
+        <div class="body"><div class="n">STEP 2</div><h3 data-t="st2h"></h3><p data-t="st2p"></p></div>
       </div>
       <div class="step">
-        <svg viewBox="0 0 120 120" fill="none" stroke="#14346E" stroke-width="2.5" stroke-linecap="round"><rect x="22" y="18" width="76" height="84" rx="6" fill="#F5F6F8"/><rect x="34" y="50" width="52" height="38" rx="3" fill="#0E1B33" stroke="#0E1B33"/><path d="M42 68h20" stroke="#F5B93F"/><path d="M42 76h12" stroke="#4FD1B4"/><path d="M44 30h32" /></svg>
-        <div class="n">STEP 3</div><h3 data-t="st3h"></h3><p data-t="st3p"></p>
+        <div class="media"><svg viewBox="0 0 240 170" fill="none" aria-hidden="true">
+          <defs><linearGradient id="frC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF8F1"/><stop offset="1" stop-color="#EDE4D2"/></linearGradient>
+          <linearGradient id="scC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3A86"/><stop offset="1" stop-color="#2C62D8"/></linearGradient>
+          <radialGradient id="glC" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5B8DEF" stop-opacity=".35"/><stop offset="1" stop-color="#5B8DEF" stop-opacity="0"/></radialGradient></defs>
+          <ellipse cx="120" cy="80" rx="96" ry="64" fill="url(#glC)"/>
+          <rect x="50" y="20" width="140" height="122" rx="11" fill="url(#frC)" stroke="#D6CBB5" stroke-width="1.5"/>
+          <rect x="60" y="30" width="120" height="102" rx="7" fill="none" stroke="#E2D8C4" stroke-width="1.5"/>
+          <rect x="74" y="46" width="92" height="62" rx="5" fill="url(#scC)"/>
+          <circle cx="88" cy="62" r="6" fill="#F5C842"/><circle cx="86" cy="61" r=".9" fill="#5A4300"/><circle cx="90" cy="61" r=".9" fill="#5A4300"/><path d="M85.5 64.5h5" stroke="#5A4300" stroke-width="1" stroke-linecap="round"/>
+          <rect x="99" y="58" width="36" height="7" rx="3.5" fill="#F5C842"/><rect x="139" y="59.5" width="16" height="4" rx="2" fill="#9CB5EC"/>
+          <rect x="84" y="78" width="30" height="6" rx="3" fill="#2BB394"/><rect x="114" y="78" width="26" height="6" fill="#F2C230"/><rect x="140" y="78" width="16" height="6" rx="3" fill="#E0645A"/>
+          <rect x="125" y="75" width="2.4" height="12" rx="1.2" fill="#fff"/>
+          <rect x="84" y="94" width="40" height="4" rx="2" fill="#9CB5EC"/><rect x="128" y="94" width="18" height="4" rx="2" fill="#5EE0B5"/>
+          <g stroke="#F2A31B" stroke-width="2.4" stroke-linecap="round"><path d="M64 44l-8-6M60 77h-10M64 110l-8 6M176 44l8-6M180 77h10M176 110l8 6"/></g>
+          <circle cx="58" cy="28" r="2.6" fill="#CFC3AB"/><circle cx="182" cy="28" r="2.6" fill="#CFC3AB"/><circle cx="58" cy="134" r="2.6" fill="#CFC3AB"/><circle cx="182" cy="134" r="2.6" fill="#CFC3AB"/>
+        </svg></div>
+        <div class="body"><div class="n">STEP 3</div><h3 data-t="st3h"></h3><p data-t="st3p"></p></div>
       </div>
     </div>
   </div>
@@ -453,10 +509,10 @@ body{letter-spacing:-.005em}
       <h2 data-t="s3h"></h2>
       <p data-t="s3p"></p>
     </div>
-    <div class="tri rv">
-      <div class="ok"><b data-t="j1"></b><span data-t="j1s"></span></div>
-      <div class="cau"><b data-t="j2"></b><span data-t="j2s"></span></div>
-      <div class="dng"><b data-t="j3"></b><span data-t="j3s"></span></div>
+    <div class="tri rv stagger">
+      <div class="ok"><svg class="face" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="#fff" fill-opacity=".2"/><circle cx="18.5" cy="22" r="2.8" fill="#fff"/><circle cx="33.5" cy="22" r="2.8" fill="#fff"/><path d="M16.5 31c3.5 5 15.5 5 19 0" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg><b data-t="j1"></b><span data-t="j1s"></span></div>
+      <div class="cau"><svg class="face" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="#fff" fill-opacity=".2"/><circle cx="18.5" cy="22" r="2.8" fill="#fff"/><circle cx="33.5" cy="22" r="2.8" fill="#fff"/><path d="M17 33h18" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg><b data-t="j2"></b><span data-t="j2s"></span></div>
+      <div class="dng"><svg class="face" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="#fff" fill-opacity=".2"/><circle cx="18.5" cy="22" r="2.8" fill="#fff"/><circle cx="33.5" cy="22" r="2.8" fill="#fff"/><path d="M16.5 36c3.5-5 15.5-5 19 0" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg><b data-t="j3"></b><span data-t="j3s"></span></div>
     </div>
   </div>
 </section>
@@ -464,8 +520,8 @@ body{letter-spacing:-.005em}
 <!-- ============ 숫자 스트립 ============ -->
 <div class="strip">
   <div class="wrap strip-in">
-    <div><div class="big">4.3<small>"</small></div><div class="lab" data-t="k1">컬러 디스플레이</div></div>
-    <div><div class="big">100<small>A</small></div><div class="lab" data-t="k2">비침습 CT 계측</div></div>
+    <div><div class="big"><span data-count="4.3" data-dec="1">4.3</span><small>"</small></div><div class="lab" data-t="k1">컬러 디스플레이</div></div>
+    <div><div class="big"><span data-count="100">100</span><small>A</small></div><div class="lab" data-t="k2">비침습 CT 계측</div></div>
     <div><div class="big">0<small>원</small></div><div class="lab" data-t="k3">통신비 · 서버비</div></div>
     <div><div class="big">0<small>건</small></div><div class="lab" data-t="k4">전선 절단 · 배선 공사</div></div>
   </div>
@@ -515,7 +571,7 @@ body{letter-spacing:-.005em}
 <section class="scene white" id="company">
   <div class="wrap co rv">
     <div>
-      <div class="kick" style="font-family:var(--mono);font-size:11px;letter-spacing:.28em;color:var(--amber);margin-bottom:16px" data-t="s6k">COMPANY</div>
+      <div class="kick" data-t="s6k">COMPANY</div>
       <h2 data-t="s6h"></h2>
       <p data-t="s6p"></p>
       <p data-t="s6p2"></p>
@@ -559,6 +615,7 @@ ko:{
  h1s:'POWERBOARD는 지금 쓰는 전력과 이번 달 예상 요금을 분전반 위에 항상 켜 둡니다. 공사 없이, 앱 없이.', proto:'시제품 R02 · 이번 달 누적 금액을 그대로 표시 · 실제 동작 사진',
  c1:'자세히 보기',c2:'문의하기',
  l1:'현재 사용 전력',l2:'이번 달 누적',l3:'태양광 (예정)',l4:'이번 달 예상 요금',
+ tg1:'전기 공사 없이',tg2:'앱 없이',tg3:'항상 켜진 화면',
  lfk:'EVERYDAY',lfh:'아이가 먼저 콘센트를 뽑습니다.',lfp:'아이가 있는 실증 9가정 모두, 아이가 먼저 콘센트를 뽑았습니다. 숫자를 몰라도 색과 표정으로 알 수 있습니다.',
  s1k:'INSTALLATION',s1h:'커버 하나 바꾸는 시간이면 됩니다.',
  s1p:'전선을 자르지 않습니다. 기존 분전반의 커버를 떼고, 센서를 물리고, POWERBOARD를 끼웁니다.',
@@ -599,6 +656,7 @@ ja:{
  h1s:'POWERBOARDは、今の消費電力と太陽光の発電量を分電盤の上に常時表示します。工事なし、アプリなし。', proto:'試作機R02 · 今月の累計金額をそのまま表示 · 実機の動作写真',
  c1:'詳しく見る',c2:'お問い合わせ',
  l1:'現在の消費電力',l2:'今月の累計',l3:'太陽光（予定）',l4:'今月の予想電気代',
+ tg1:'電気工事なし',tg2:'アプリ不要',tg3:'常時表示の画面',
  lfk:'EVERYDAY',lfh:'子どもが先にコンセントを抜きます。',lfp:'お子さまのいる実証家庭9世帯すべてで、子どもが先にコンセントを抜きました。数字が分からなくても、色と表情で分かります。',
  s1k:'INSTALLATION',s1h:'カバーを一枚替える時間で済みます。',
  s1p:'電線は切りません。既存の分電盤カバーを外し、センサーを取り付け、POWERBOARDをはめ込むだけです。',
@@ -639,6 +697,7 @@ en:{
  h1s:'POWERBOARD keeps your live consumption and projected bill on the breaker panel, always on. No rewiring, no app.', proto:'Prototype R02 · shows the month-to-date bill, not just kWh · photo of the working unit',
  c1:'Learn more',c2:'Contact',
  l1:'Current load',l2:'This month',l3:'Solar (planned)',l4:'Projected bill',
+ tg1:'No rewiring',tg2:'No app',tg3:'Always-on screen',
  lfk:'EVERYDAY',lfh:'Kids unplug first.',lfp:'In all 9 trial homes with children, the kids were the first to unplug. No numbers needed: color and a face tell them.',
  s1k:'INSTALLATION',s1h:'It takes as long as changing a cover.',
  s1p:'No wire is cut. Remove the existing cover, clip on the sensors, fit POWERBOARD in its place.',
@@ -798,6 +857,11 @@ function onScroll(){
 window.addEventListener('scroll',onScroll,{passive:true});
 
 try{apply(LANG);}catch(e){console.warn(e);}onScroll();
+(function(){ try{
+  const im=document.getElementById('hlImg'); if(!im||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let raf=0; const f=()=>{ raf=0; const y=Math.min(scrollY,innerHeight); im.style.transform=`translateY(${y*0.08}px) scale(${1.04+y/innerHeight*0.03})`; };
+  addEventListener('scroll',()=>{ if(!raf) raf=requestAnimationFrame(f); },{passive:true}); f();
+}catch(e){} })();
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(tick,2400);
 </script>
 </body>
