@@ -15,7 +15,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
 <title>POWERBOARD | ㈜에너인프라</title>
-<meta name="description" content="분전반 커버를 바꾸면 전기가 보입니다. 공사 없이, 앱 없이, 항상.">
+<meta name="description" content="분전반 커버를 바꾸면 이번 달 전기요금이 보입니다. 공사 없이 설치하고, 앱을 열지 않아도 늘 켜져 있는 POWERBOARD.">
 <script type="module" src="https://unpkg.com/@google/model-viewer@3/dist/model-viewer.min.js"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -346,6 +346,7 @@ body{letter-spacing:-.005em}
     </a>
     <nav class="nav" id="nav">
       <a href="product.html" data-t="np">제품</a>
+      <a href="solutions.html" data-t="ns">솔루션</a>
       <a href="company.html" data-t="nc">회사소개</a>
       <a href="news.html" data-t="nn">소식</a>
       <a href="contact.html" data-t="nq">문의</a>
@@ -396,13 +397,41 @@ body{letter-spacing:-.005em}
 <div class="subnav">
   <div class="wrap subnav-in">
     <b>POWERBOARD</b>
+    <a href="#why" data-t="n6">이유</a>
     <a href="#install" data-t="n1">설치</a>
-    <a href="#circuit" data-t="n2">기능</a>
+    <a href="#markets" data-t="n7">시장</a>
     <a href="#spec" data-t="n3">사양</a>
     <a href="#japan" data-t="n4">일본</a>
     <a href="contact.html" class="btn btn-amber" style="padding:7px 16px;font-size:12px;border-bottom:0" data-t="c2">문의하기</a>
   </div>
 </div>
+
+<!-- ============ 이유: 누진 계단 ============ -->
+<section class="scene white" id="why">
+  <div class="wrap">
+    <div class="scene-head rv">
+      <div class="kick">WHY</div>
+      <h2 data-t="wyh"></h2>
+      <p data-t="wyp"></p>
+    </div>
+    <div class="why rv">
+      <div class="chart">
+        <div class="jump"><span class="v" data-t="wyjv"></span><span class="t" data-t="wyjt"></span></div>
+        <div class="bars">
+          <div class="st s1"><span data-t="wy1"></span></div>
+          <div class="st s2"><span data-t="wy2"></span><b>214.6</b></div>
+          <div class="st s3"><span data-t="wy3"></span><b>307.3</b></div>
+        </div>
+        <div class="axis"><span style="left:0">0</span><span style="left:40%">200</span><span style="left:80%">400</span><span>kWh</span></div>
+      </div>
+      <div class="wyc">
+        <div><b>4.6<small>×</small></b><p data-t="wyc1"></p></div>
+        <div><b data-t="wyc2v"></b><p data-t="wyc2"></p></div>
+      </div>
+    </div>
+    <p class="wysrc note-s rv" data-t="wysrc"></p>
+  </div>
+</section>
 
 <!-- ============ 장면 1: 설치 ============ -->
 <section class="scene white" id="install">
@@ -477,30 +506,6 @@ body{letter-spacing:-.005em}
   </div>
 </section>
 
-<!-- ============ 장면 2: 회로별 ============ -->
-<section class="scene dark" id="circuit">
-  <div class="wrap">
-    <div class="scene-head rv">
-      <div class="kick" data-t="s2k">PER-CIRCUIT</div>
-      <h2 data-t="s2h"></h2>
-      <p data-t="s2p"></p>
-    </div>
-    <div class="visual circuits rv">
-      <div class="clist" id="clist"></div>
-      <div>
-        <svg viewBox="0 0 320 240" fill="none" aria-hidden="true">
-          <rect x="20" y="20" width="280" height="200" rx="10" fill="#E3E7EC" stroke="#C3CAD3"/>
-          <g id="svgbk"></g>
-          <rect x="40" y="130" width="240" height="70" rx="5" fill="#08111D" stroke="#03070D"/>
-          <text x="52" y="160" font-family="ui-monospace,monospace" font-size="20" fill="#F4F7FA" id="svgKw">2.41 kW</text>
-          <text x="52" y="184" font-family="ui-monospace,monospace" font-size="10" fill="#586B82" letter-spacing="2">POWERBOARD</text>
-        </svg>
-        <div class="demo-note" data-t="demo">※ 화면과 수치는 동작 예시입니다. 실측 데이터가 아닙니다.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ 장면 3: 판단 ============ -->
 <section class="scene white" id="judge">
   <div class="wrap">
@@ -514,6 +519,23 @@ body{letter-spacing:-.005em}
       <div class="cau"><svg class="face" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="#fff" fill-opacity=".2"/><circle cx="18.5" cy="22" r="2.8" fill="#fff"/><circle cx="33.5" cy="22" r="2.8" fill="#fff"/><path d="M17 33h18" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg><b data-t="j2"></b><span data-t="j2s"></span></div>
       <div class="dng"><svg class="face" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="#fff" fill-opacity=".2"/><circle cx="18.5" cy="22" r="2.8" fill="#fff"/><circle cx="33.5" cy="22" r="2.8" fill="#fff"/><path d="M16.5 36c3.5-5 15.5-5 19 0" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg><b data-t="j3"></b><span data-t="j3s"></span></div>
     </div>
+    <p class="jnote note-s rv" data-t="jnote"></p>
+  </div>
+</section>
+
+<!-- ============ 시장 ============ -->
+<section class="scene" id="markets">
+  <div class="wrap">
+    <div class="scene-head rv">
+      <div class="kick">MARKETS</div>
+      <h2 data-t="mkh"></h2>
+      <p data-t="mkp"></p>
+    </div>
+    <div class="mkt rv stagger">
+      <a class="mkc" href="solutions.html#school"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.2V16c3.5 2.6 8.5 2.6 12 0v-4.8"/></svg></div><span class="tg" data-t="mk1t"></span><h3 data-t="mk1h"></h3><p data-t="mk1p"></p><span class="go" data-t="mkl"></span></a>
+      <a class="mkc" href="solutions.html#public"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/><path d="M2 20h20"/></svg></div><span class="tg" data-t="mk2t"></span><h3 data-t="mk2h"></h3><p data-t="mk2p"></p><span class="go" data-t="mkl"></span></a>
+      <a class="mkc" href="solutions.html#home"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div><span class="tg" data-t="mk3t"></span><h3 data-t="mk3h"></h3><p data-t="mk3p"></p><span class="go" data-t="mkl"></span></a>
+    </div>
   </div>
 </section>
 
@@ -522,8 +544,8 @@ body{letter-spacing:-.005em}
   <div class="wrap strip-in">
     <div><div class="big"><span data-count="4.3" data-dec="1">4.3</span><small>"</small></div><div class="lab" data-t="k1">컬러 디스플레이</div></div>
     <div><div class="big"><span data-count="100">100</span><small>A</small></div><div class="lab" data-t="k2">비침습 CT 계측</div></div>
-    <div><div class="big">0<small>원</small></div><div class="lab" data-t="k3">통신비 · 서버비</div></div>
-    <div><div class="big">0<small>건</small></div><div class="lab" data-t="k4">전선 절단 · 배선 공사</div></div>
+    <div><div class="big"><span data-count="15">15</span><small data-t="k3u">분</small></div><div class="lab" data-t="k3">직접 설치</div></div>
+    <div><div class="big">0<small data-t="k4u">건</small></div><div class="lab" data-t="k4">전선 절단 · 배선 공사</div></div>
   </div>
 </div>
 
@@ -537,7 +559,7 @@ body{letter-spacing:-.005em}
     <table class="spec rv">
       <tr><th data-t="sp1">제어부</th><td>ESP32-S3 · Wi-Fi / BLE</td></tr>
       <tr><th data-t="sp2">표시부</th><td>4.3" TFT LCD · 480 × 272</td></tr>
-      <tr><th data-t="sp3">전류 계측</th><td data-t="sp3v">CT 클램프 · 회로별 · 최대 100 A</td></tr>
+      <tr><th data-t="sp3">전류 계측</th><td data-t="sp3v"></td></tr>
       <tr><th data-t="sp4">시각 기준</th><td>RTC DS3231</td></tr>
       <tr><th data-t="sp5">기판</th><td>120.00 × 74.00 mm · 2-layer</td></tr>
       <tr><th data-t="sp6">설치</th><td data-t="sp6v">분전반 커버 교체형 · 공사 불필요</td></tr>
@@ -559,10 +581,11 @@ body{letter-spacing:-.005em}
       <div class="gen"><div class="k" data-t="d1">発電 · 태양광</div><div class="v"><span id="jGen">1.32</span><small>kW</small></div></div>
       <div><div class="k" data-t="d2">消費 · 사용</div><div class="v"><span id="jUse">2.41</span><small>kW</small></div></div>
     </div>
+    <p class="note-s" style="margin-top:12px;text-align:center" data-t="jpnote"></p>
     <div class="rmap rv">
       <div><b>2026</b><span data-t="r1">일본 사양 설계 · 100V / 50Hz</span></div>
       <div><b>2027</b><span data-t="r2">PSE 인증 · 도쿄 실증</span></div>
-      <div><b>2028</b><span data-t="r3">판매 개시</span></div>
+      <div><b>2028~</b><span data-t="r3">판매 개시</span></div>
     </div>
   </div>
 </section>
@@ -608,131 +631,7 @@ body{letter-spacing:-.005em}
 <script>
 try{ if("IntersectionObserver" in window){ document.documentElement.classList.add("js"); const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.1}); addEventListener("DOMContentLoaded",()=>document.querySelectorAll(".rv").forEach(el=>io.observe(el))); } }catch(e){}
 
-const I18N={
-ko:{
- np:'제품',nc:'회사소개',nn:'소식',nq:'문의',
- brand:'에너인프라',n1:'설치',n2:'기능',n3:'사양',n4:'일본',n5:'회사',
- h1:'분전반 커버를 바꾸면,<br>전기가 보입니다.',
- h1s:'POWERBOARD는 지금 쓰는 전력과 이번 달 예상 요금을 분전반 위에 항상 켜 둡니다. 공사 없이, 앱 없이.', proto:'시제품 R02 · 이번 달 누적 금액을 그대로 표시 · 실제 동작 사진',
- c1:'자세히 보기',c2:'문의하기',
- l1:'현재 사용 전력',l2:'이번 달 누적',l3:'태양광 (예정)',l4:'이번 달 예상 요금',
- tg1:'전기 공사 없이',tg2:'앱 없이',tg3:'항상 켜진 화면',
- lfk:'EVERYDAY',lfh:'아이가 먼저 콘센트를 뽑습니다.',lfp:'아이가 있는 실증 9가정 모두, 아이가 먼저 콘센트를 뽑았습니다. 숫자를 몰라도 색과 표정으로 알 수 있습니다.',
- s1k:'INSTALLATION',s1h:'커버 하나 바꾸는 시간이면 됩니다.',
- s1p:'전선을 자르지 않습니다. 기존 분전반의 커버를 떼고, 센서를 물리고, POWERBOARD를 끼웁니다.',
- st1h:'커버를 뗍니다',st1p:'기존 분전반 커버의 나사만 풉니다.',
- st2h:'센서를 물립니다',st2p:'CT 클램프를 회로 전선에 끼웁니다. 전선은 그대로입니다.',
- st3h:'POWERBOARD를 끼웁니다',st3p:'같은 자리에 장착하면 화면이 켜집니다.',
- s2k:'PER-CIRCUIT',s2h:'어디서 쓰고 있는지 보입니다.',
- s2p:'집 전체 합계가 아니라 에어컨, 주방, 조명처럼 회로 단위로 계측합니다.',
- demo:'※ 화면과 수치는 동작 예시입니다. 실측 데이터가 아닙니다.',
- circuits:[['에어컨',1.24,'a'],['주방',0.62,'a'],['거실',0.31,'a'],['조명',0.12,'a'],['태양광',1.32,'g']],
- s3k:'ALWAYS ON',s3h:'앱을 열지 않아도, 항상 켜져 있습니다.',
- s3p:'화면은 분전반에 붙어 있습니다. 지나가면서 보게 되고, 세 가지 색으로 지금 상태를 알려줍니다.',
- j1:'여유',j1s:'이 속도로 써도 이번 달 누진 구간 안입니다.',
- j2:'주의',j2s:'현재 속도라면 다음 구간에 가까워집니다.',
- j3:'초과',j3s:'다음 구간에 들어섰습니다. 단가가 올라갑니다.',
- k1:'컬러 디스플레이',k2:'비침습 CT 계측',k3:'통신비 · 서버비',k4:'전선 절단 · 배선 공사',
- s4h:'사양',
- sp1:'제어부',sp2:'표시부',sp3:'전류 계측',sp4:'시각 기준',sp5:'기판',sp6:'설치',sp7:'연동',sp8:'개발 단계',
- sp3v:'비침습 CT 클램프 · 전체 계측 1채널 (회로별 개발 중) · 최대 100 A',sp6v:'분전반 커버 교체형 · 공사 불필요',sp7v:'단독 동작 · 인터넷 불필요',sp8v:'시제품 완성 · 테스트 진행 중',
- s5h:'발전과 소비를 한 화면에.',
- s5p:'일본 사양은 태양광 발전량과 소비 전력을 함께 표시합니다. 도쿄전력 종량제 구간 기준으로 동작합니다.',
- d1:'발전 · 태양광',d2:'소비 · 사용',
- r1:'일본 사양 설계 · 100V / 50Hz',r2:'PSE 인증 · 도쿄 실증',r3:'판매 개시',
- s6k:'COMPANY',s6h:'전기를 보이게 만드는 회사',
- s6p:'에너인프라는 이미 지어진 집과 건물에서도 전기 사용을 바로 확인할 수 있게 하는 장치를 만듭니다. 회로 설계, 기판, 펌웨어, 기구 설계를 직접 개발합니다.',
- s6p2:'기후에너지환경부 에코스타트업(2026) 지원으로 시제품을 완성했고, 「2026 에코스타트업 GREEN IR DAY」에서 우수상을 받았습니다. 한국과 일본 양쪽에 기술·경영 자문을 두고 있습니다.',s6p3:'한국도로공사·한국수자원공사·한국철도공사의 지원 과제와 에너지공기업 기술나눔(한국전력공사 특허 2건 이전)에도 선정되었습니다.',
- co1:'상호',co2:'대표자',co3:'설립',co4:'자본금',co5:'사업자등록번호',co6:'법인등록번호',co7:'소재지',co8:'사업',
- co1v:'주식회사 에너인프라',co2v:'유완재',co3v:'2026년 7월 2일',co4v:'35,000,000원',
- co7v:'경기도 남양주시 진접읍 경복대로 425-80, 경복대학교 충효관 4층 6418호',co8v:'전력 모니터링 장치 개발·제조',
- cth:'도입과 협업, 편하게 문의해 주세요.',ctp:'제품 도입, 실증 참여, 해외 파트너십 모두 환영합니다.',
- ft:'© 2026 주식회사 에너인프라',ftaddr:'경기도 남양주시 진접읍 경복대로 425-80, 경복대학교 충효관 4층 6418호',
- cur:'₩',billBase:48200,billUnit:1
-},
-ja:{
- np:'製品',nc:'会社紹介',nn:'ニュース',nq:'お問い合わせ',
- brand:'エナーインフラ',n1:'設置',n2:'機能',n3:'仕様',n4:'日本',n5:'会社',
- h1:'分電盤のカバーを替えると、<br>電気が見えます。',
- h1s:'POWERBOARDは、今の消費電力と太陽光の発電量を分電盤の上に常時表示します。工事なし、アプリなし。', proto:'試作機R02 · 今月の累計金額をそのまま表示 · 実機の動作写真',
- c1:'詳しく見る',c2:'お問い合わせ',
- l1:'現在の消費電力',l2:'今月の累計',l3:'太陽光（予定）',l4:'今月の予想電気代',
- tg1:'電気工事なし',tg2:'アプリ不要',tg3:'常時表示の画面',
- lfk:'EVERYDAY',lfh:'子どもが先にコンセントを抜きます。',lfp:'お子さまのいる実証家庭9世帯すべてで、子どもが先にコンセントを抜きました。数字が分からなくても、色と表情で分かります。',
- s1k:'INSTALLATION',s1h:'カバーを一枚替える時間で済みます。',
- s1p:'電線は切りません。既存の分電盤カバーを外し、センサーを取り付け、POWERBOARDをはめ込むだけです。',
- st1h:'カバーを外す',st1p:'既存カバーのネジを外します。',
- st2h:'センサーを取り付ける',st2p:'CTクランプを回路の電線に挟みます。電線はそのままです。',
- st3h:'POWERBOARDをはめる',st3p:'同じ位置に装着すると画面が点灯します。',
- s2k:'PER-CIRCUIT',s2h:'どこで使っているかが見えます。',
- s2p:'家全体の合計ではなく、エアコン・キッチン・照明のように回路単位で計測します。',
- demo:'※ 画面と数値は動作イメージです。実測データではありません。',
- circuits:[['エアコン',1.24,'a'],['キッチン',0.62,'a'],['リビング',0.31,'a'],['照明',0.12,'a'],['太陽光',1.32,'g']],
- s3k:'ALWAYS ON',s3h:'アプリを開かなくても、常に点いています。',
- s3p:'画面は分電盤に付いています。通りがかりに目に入り、三色で今の状態を伝えます。',
- j1:'余裕',j1s:'このペースなら今月の料金段階の範囲内です。',
- j2:'注意',j2s:'このペースだと次の段階に近づきます。',
- j3:'超過',j3s:'次の段階に入りました。単価が上がります。',
- k1:'カラーディスプレイ',k2:'非侵襲CT計測',k3:'通信費・サーバー費',k4:'電線切断・配線工事',
- s4h:'仕様',
- sp1:'制御部',sp2:'表示部',sp3:'電流計測',sp4:'時刻基準',sp5:'基板',sp6:'設置',sp7:'連携',sp8:'開発段階',
- sp3v:'CTクランプ · 回路別 · 最大100 A',sp6v:'分電盤カバー交換型 · 工事不要',sp7v:'単独動作 · インターネット不要',sp8v:'試作機完成 · テスト実施中',
- s5h:'発電と消費を、ひとつの画面に。',
- s5p:'日本仕様は太陽光の発電量と消費電力を並べて表示します。東京電力の従量電灯の段階を基準に動作します。',
- d1:'発電 · 太陽光',d2:'消費 · 使用',
- r1:'日本仕様の設計 · 100V / 50Hz',r2:'PSE認証 · 東京での実証',r3:'販売開始',
- s6k:'COMPANY',s6h:'電気を「見える」ようにする会社',
- s6p:'エナーインフラは、既築の住宅や建物でも電気の使用をすぐ確認できる機器をつくっています。回路設計、基板、ファームウェア、筐体設計を自社で開発しています。',
- s6p2:'韓国気候エネルギー環境部エコスタートアップ（2026）の支援で試作機を完成させ、「2026 エコスタートアップ GREEN IR DAY」で優秀賞を受賞しました。韓国と日本の双方に技術・経営の顧問を置いています。',s6p3:'韓国道路公社・韓国水資源公社・韓国鉄道公社の支援課題、エネルギー公企業の技術共有事業（KEPCO特許2件の移転）にも採択されています。',
- co1:'商号',co2:'代表者',co3:'設立',co4:'資本金',co5:'事業者登録番号',co6:'法人番号',co7:'所在地',co8:'事業内容',
- co1v:'株式会社エナーインフラ',co2v:'代表取締役 ユ・ワンジェ',co3v:'2026年7月2日',co4v:'3,500万ウォン',
- co7v:'韓国 京畿道南楊州市榛接邑慶福大路425-80 慶福大学校 忠孝館4階6418号',co8v:'電力モニタリング機器の開発・製造',
- cth:'導入や協業について、お気軽にお問い合わせください。',ctp:'製品導入、実証への参加、海外パートナーシップを歓迎します。',
- ft:'© 2026 株式会社エナーインフラ',ftaddr:'韓国 京畿道南楊州市榛接邑慶福大路425-80 慶福大学校 忠孝館4階6418号',
- cur:'¥',billBase:7400,billUnit:1
-},
-en:{
- np:'Product',nc:'Company',nn:'News',nq:'Contact',
- brand:'ENER INFRA',n1:'Install',n2:'Features',n3:'Specs',n4:'Japan',n5:'Company',
- h1:'Change the panel cover.<br>See your electricity.',
- h1s:'POWERBOARD keeps your live consumption and projected bill on the breaker panel, always on. No rewiring, no app.', proto:'Prototype R02 · shows the month-to-date bill, not just kWh · photo of the working unit',
- c1:'Learn more',c2:'Contact',
- l1:'Current load',l2:'This month',l3:'Solar (planned)',l4:'Projected bill',
- tg1:'No rewiring',tg2:'No app',tg3:'Always-on screen',
- lfk:'EVERYDAY',lfh:'Kids unplug first.',lfp:'In all 9 trial homes with children, the kids were the first to unplug. No numbers needed: color and a face tell them.',
- s1k:'INSTALLATION',s1h:'It takes as long as changing a cover.',
- s1p:'No wire is cut. Remove the existing cover, clip on the sensors, fit POWERBOARD in its place.',
- st1h:'Remove the cover',st1p:'Unscrew the existing panel cover.',
- st2h:'Clip the sensors',st2p:'CT clamps go around each circuit wire. Wires stay untouched.',
- st3h:'Fit POWERBOARD',st3p:'Mount it in the same place and the screen turns on.',
- s2k:'PER-CIRCUIT',s2h:'See where the power goes.',
- s2p:'Not a single household total — measurement per circuit: air conditioning, kitchen, lighting.',
- demo:'※ Screens and figures are for demonstration, not measured data.',
- circuits:[['Air con',1.24,'a'],['Kitchen',0.62,'a'],['Living',0.31,'a'],['Lighting',0.12,'a'],['Solar',1.32,'g']],
- s3k:'ALWAYS ON',s3h:'Always on, without opening an app.',
- s3p:'The screen lives on the panel. You see it in passing, and three colours tell you where you stand.',
- j1:'Fine',j1s:'At this rate you stay within this month\'s tariff tier.',
- j2:'Caution',j2s:'At this rate you approach the next tier.',
- j3:'Over',j3s:'You have entered the next tier. The unit price rises.',
- k1:'Colour display',k2:'Non-invasive CT sensing',k3:'Connectivity & server fees',k4:'Wires cut · rewiring',
- s4h:'Specifications',
- sp1:'Controller',sp2:'Display',sp3:'Current sensing',sp4:'Time base',sp5:'Board',sp6:'Installation',sp7:'Connectivity',sp8:'Stage',
- sp3v:'CT clamps · per circuit · up to 100 A',sp6v:'Cover replacement · no rewiring',sp7v:'Standalone · no internet required',sp8v:'Prototype completed · under test',
- s5h:'Generation and consumption on one screen.',
- s5p:'The Japanese version shows solar output next to consumption and follows TEPCO tariff tiers.',
- d1:'Generation · Solar',d2:'Consumption',
- r1:'Japan spec design · 100V / 50Hz',r2:'PSE certification · Tokyo trial',r3:'Sales launch',
- s6k:'COMPANY',s6h:'A company that makes electricity visible',
- s6p:'EnerInfra builds devices that make power use immediately visible in homes and buildings that already exist. Circuit design, PCB, firmware and enclosure are developed in-house.',
- s6p2:'Prototypes were completed under the Korean Ministry of Climate, Energy and Environment Eco-Startup programme (2026), and the company won an Excellence Award at the 2026 Eco-Startup GREEN IR DAY. Technical and business advisors are based in both Korea and Japan.',s6p3:'EnerInfra has also been selected for programmes run by Korea Expressway Corporation, K-water and KORAIL, and for the energy public enterprise technology sharing programme (two KEPCO patents).',
- co1:'Company',co2:'CEO',co3:'Founded',co4:'Capital',co5:'Business Reg. No.',co6:'Corporate Reg. No.',co7:'Address',co8:'Business',
- co1v:'EnerInfra Inc.',co2v:'Wan Jae Yoo',co3v:'2 July 2026',co4v:'KRW 35,000,000',
- co7v:'Rm 6418, Chunghyo Hall, Kyungbok University, 425-80 Gyeongbok-daero, Namyangju-si, Gyeonggi-do 12051, Korea',co8v:'Development and manufacture of power monitoring devices',
- cth:'Interested in deploying or partnering? Get in touch.',ctp:'Product deployment, field trials and overseas partnerships are all welcome.',
- ft:'© 2026 EnerInfra Inc.',ftaddr:'Rm 6418, Chunghyo Hall, Kyungbok University, 425-80 Gyeongbok-daero, Namyangju-si, Gyeonggi-do 12051, Korea',
- cur:'¥',billBase:5600,billUnit:1
-}};
-I18N.en.cur='$';I18N.en.billBase=36;
+const I18N={"ko": {"np": "제품", "nc": "회사소개", "nn": "소식", "nq": "문의", "brand": "에너인프라", "n1": "설치", "n3": "사양", "n4": "일본", "h1": "분전반 커버를 바꾸면,<br>전기가 보입니다.", "h1s": "POWERBOARD는 이번 달 예상 요금과 누진 구간을 분전반 위에 늘 켜 둡니다. 공사 없이 설치하고, 앱을 열지 않아도 보입니다.", "proto": "시제품 · 이번 달 누적 금액을 그대로 표시 · 실제 동작 사진", "c1": "자세히 보기", "c2": "문의하기", "l1": "현재 사용 전력", "l2": "이번 달 누적", "l3": "태양광 (예정)", "l4": "이번 달 예상 요금", "tg1": "전기 공사 없이", "tg2": "앱을 열지 않아도", "tg3": "늘 켜진 화면", "lfk": "EVERYDAY", "lfh": "아이의 작은 손끝에서,<br>절약이 시작됩니다.", "lfp": "아이가 있는 실증 9가정 모두, 화면을 본 아이가 먼저 콘센트를 뽑았습니다. 숫자를 몰라도 색과 표정으로 알 수 있습니다.", "s1k": "INSTALLATION", "s1h": "커버 하나 바꾸는 시간이면 됩니다.", "s1p": "전선을 자르지 않습니다. 기존 분전반 커버를 떼고, 집게형 센서를 물리고, POWERBOARD를 끼웁니다.", "st1h": "커버를 뗍니다", "st1p": "기존 분전반 커버의 나사만 풉니다.", "st2h": "센서를 물립니다", "st2p": "집게형 센서(CT)를 전선에 끼웁니다. 전선은 그대로입니다.", "st3h": "POWERBOARD를 끼웁니다", "st3p": "같은 자리에 장착하면 화면이 켜집니다.", "s3k": "ALWAYS ON", "s3h": "앱을 열지 않아도, 늘 켜져 있습니다.", "s3p": "화면은 분전반에 붙어 있습니다. 지나가면서 보게 되고, 색과 표정으로 지금 어느 구간인지 알려 줍니다.", "j1": "안전", "j1s": "1구간 · 200kWh까지. 가장 낮은 단가로 쓰고 있습니다.", "j2": "주의", "j2s": "2구간 · 201~400kWh. 단가가 한 단계 올랐습니다.", "j3": "위험", "j3s": "3구간 · 401kWh부터. 가장 높은 단가와 기본요금이 붙습니다.", "k1": "컬러 디스플레이", "k2": "집게형 센서 계측", "k3": "직접 설치", "k4": "전선 절단 · 배선 공사", "s4h": "사양", "sp1": "제어부", "sp2": "표시부", "sp3": "전류 계측", "sp4": "시각 기준", "sp5": "기판", "sp6": "설치", "sp7": "연동", "sp8": "개발 단계", "sp3v": "집게형 CT 센서 · 집 전체 1채널 · 최대 100 A (회로별 계측은 2028년 계획)", "sp6v": "분전반 커버 교체형 · 공사 불필요", "sp7v": "단독 동작 · 와이파이 연결은 선택", "sp8v": "시제품 20세트 · 15가정 실사용 중 · KC 인증 진행", "s5h": "발전과 소비를 한 화면에.", "s5p": "일본 사양은 태양광 발전량과 소비 전력을 한 화면에 보여 주도록 설계하고 있습니다. 도쿄전력 종량제 구간을 기준으로 합니다.", "d1": "발전 · 태양광", "d2": "소비 · 사용", "r1": "일본 사양 설계 · 100V", "r2": "도쿄 실증 · PSE 인증", "r3": "현지 파트너와 판매", "s6k": "COMPANY", "s6h": "전기를 보이게 만드는 회사", "s6p": "에너인프라는 이미 지어진 집과 건물에서도 전기 사용을 바로 확인할 수 있게 하는 장치를 만듭니다. 회로 설계, 기판, 펌웨어, 기구 설계를 직접 개발합니다.", "s6p2": "기후에너지환경부 에코스타트업(2026) 지원으로 시제품을 완성했고, 「2026 에코스타트업 GREEN IR DAY」에서 우수상을 받았습니다. 한국과 일본 양쪽에 기술·경영 자문을 두고 있습니다.", "s6p3": "한국도로공사·한국수자원공사·한국철도공사의 지원 과제와 에너지공기업 기술나눔(한국전력공사 특허 2건 이전)에도 선정되었습니다.", "co1": "상호", "co2": "대표자", "co3": "설립", "co4": "자본금", "co5": "사업자등록번호", "co6": "법인등록번호", "co7": "소재지", "co8": "사업", "co1v": "주식회사 에너인프라", "co2v": "유완재", "co3v": "2026년 7월 2일", "co4v": "35,000,000원", "co7v": "경기도 남양주시 진접읍 경복대로 425-80, 경복대학교 충효관 4층 6418호", "co8v": "전력 모니터링 장치 개발·제조, 산업안전 관제 시스템", "cth": "도입과 협업, 편하게 문의해 주세요.", "ctp": "제품 도입, 실증 참여, 해외 파트너십 모두 환영합니다.", "ft": "© 2026 주식회사 에너인프라", "ftaddr": "경기도 남양주시 진접읍 경복대로 425-80, 경복대학교 충효관 4층 6418호", "cur": "₩", "billBase": 48200, "billUnit": 1, "ns": "솔루션", "n6": "이유", "n7": "시장", "wyh": "1kWh 차이로 요금이 6,802원 뜁니다.", "wyp": "전기요금은 계단처럼 오릅니다. 그런데 지금 몇 kWh를 썼는지는 다음 달 고지서가 와야 압니다.", "wyjv": "+6,802원", "wyjt": "딱 1kWh 차이 · 401kWh가 되는 순간", "wy1": "1구간", "wy2": "2구간 · 원/kWh", "wy3": "3구간 · 원/kWh", "wyc1": "400 → 401kWh가 되는 순간 기본요금이 1,600원에서 7,300원으로 바뀝니다.", "wyc2v": "월 1회", "wyc2": "지금 몇 kWh를 썼는지 알 수 있는 때는 고지서가 올 때뿐입니다.", "wysrc": "한전 주택용(저압) 요금 기준 · 봄·가을·겨울(7~8월은 450kWh가 경계) · 기본요금·전력량요금·기후환경·연료비조정요금, 부가세·전력기금 포함", "jnote": "여름(7~8월)에는 300kWh·450kWh를 기준으로 판정합니다.", "mkh": "아이가 배운 절약이 집까지 갑니다", "mkp": "교실 앞 화면부터 임대 단지 세대, 우리 집 현관 옆 분전반까지.", "mk1t": "학교 · 교육청", "mk1h": "오늘 우리 반은 전기를 얼마나 썼을까?", "mk1p": "7인치 교실형 화면과 교육지원청 대시보드. 학생은 우리 반 전기를 매일 보고, 교육지원청은 관할 학교를 한눈에 비교합니다.", "mk2t": "지자체 · 공공임대", "mk2h": "바우처를 드린 집, 전기를 어떻게 쓰는지 보입니다", "mk2p": "바우처 가구의 사용량 표시, 폭염·한파 때 평소와 다른 사용 패턴 알림, 사업 성과를 보여 주는 월간 리포트.", "mk3t": "가정 · 점포", "mk3h": "분전반 커버 하나로 15분", "mk3p": "직접 설치하고, 이번 달 예상 요금과 누진 구간을 늘 봅니다. 연결 서비스는 선택입니다.", "mkl": "자세히 보기 →", "k3u": "분", "k4u": "건", "jpnote": "※ 일본 사양 화면 예시입니다."}, "ja": {"np": "製品", "nc": "会社紹介", "nn": "ニュース", "nq": "お問い合わせ", "brand": "エナーインフラ", "n1": "設置", "n3": "仕様", "n4": "日本", "h1": "分電盤のカバーを替えると、<br>電気が見えます。", "h1s": "POWERBOARDは、今月の予想料金と段階料金の位置を分電盤の上に常に表示します。工事なしで設置でき、アプリを開かなくても見えます。", "proto": "試作機 · 今月の累計金額をそのまま表示 · 実機の動作写真", "c1": "詳しく見る", "c2": "お問い合わせ", "l1": "現在の消費電力", "l2": "今月の累計", "l3": "太陽光（予定）", "l4": "今月の予想電気代", "tg1": "電気工事なし", "tg2": "アプリを開かなくても", "tg3": "常に点いている画面", "lfk": "EVERYDAY", "lfh": "子どもの小さな指先から、<br>節約が始まります。", "lfp": "お子さまのいる実証家庭9世帯すべてで、画面を見た子どもが先にコンセントを抜きました。数字が分からなくても、色と表情で分かります。", "s1k": "INSTALLATION", "s1h": "カバーを一枚替える時間で済みます。", "s1p": "電線は切りません。既存の分電盤カバーを外し、クランプ式センサーを取り付け、POWERBOARDをはめ込むだけです。", "st1h": "カバーを外す", "st1p": "既存カバーのネジを外します。", "st2h": "センサーを取り付ける", "st2p": "クランプ式センサー(CT)を電線に挟みます。電線はそのままです。", "st3h": "POWERBOARDをはめる", "st3p": "同じ位置に装着すると画面が点灯します。", "s3k": "ALWAYS ON", "s3h": "アプリを開かなくても、常に点いています。", "s3p": "画面は分電盤に付いています。通りがかりに目に入り、色と表情で今どの段階にいるかを伝えます。", "j1": "安全", "j1s": "第1段階 · 200kWhまで。いちばん低い単価で使っています。", "j2": "注意", "j2s": "第2段階 · 201~400kWh。単価が一段上がりました。", "j3": "危険", "j3s": "第3段階 · 401kWhから。いちばん高い単価と基本料金がかかります。", "k1": "カラーディスプレイ", "k2": "クランプ式センサー計測", "k3": "自分で設置", "k4": "電線切断・配線工事", "s4h": "仕様", "sp1": "制御部", "sp2": "表示部", "sp3": "電流計測", "sp4": "時刻基準", "sp5": "基板", "sp6": "設置", "sp7": "連携", "sp8": "開発段階", "sp3v": "クランプ式CTセンサー · 住宅全体1チャンネル · 最大100 A(回路別計測は2028年計画)", "sp6v": "分電盤カバー交換型 · 工事不要", "sp7v": "単独動作 · Wi-Fi接続は選択", "sp8v": "試作機20セット · 15世帯で実使用中 · KC認証を進行中", "s5h": "発電と消費を、ひとつの画面に。", "s5p": "日本仕様は、太陽光の発電量と消費電力をひとつの画面で見られるよう設計しています。東京電力の従量電灯の段階を基準にします。", "d1": "発電 · 太陽光", "d2": "消費 · 使用", "r1": "日本仕様の設計 · 100V", "r2": "東京での実証 · PSE認証", "r3": "現地パートナーと販売", "s6k": "COMPANY", "s6h": "電気を「見える」ようにする会社", "s6p": "エナーインフラは、既築の住宅や建物でも電気の使用をすぐ確認できる機器をつくっています。回路設計、基板、ファームウェア、筐体設計を自社で開発しています。", "s6p2": "韓国気候エネルギー環境部エコスタートアップ（2026）の支援で試作機を完成させ、「2026 エコスタートアップ GREEN IR DAY」で優秀賞を受賞しました。韓国と日本の双方に技術・経営の顧問を置いています。", "s6p3": "韓国道路公社・韓国水資源公社・韓国鉄道公社の支援課題、エネルギー公企業の技術共有事業（KEPCO特許2件の移転）にも採択されています。", "co1": "商号", "co2": "代表者", "co3": "設立", "co4": "資本金", "co5": "事業者登録番号", "co6": "法人番号", "co7": "所在地", "co8": "事業内容", "co1v": "株式会社エナーインフラ", "co2v": "代表取締役 ユ・ワンジェ", "co3v": "2026年7月2日", "co4v": "3,500万ウォン", "co7v": "韓国 京畿道南楊州市榛接邑慶福大路425-80 慶福大学校 忠孝館4階6418号", "co8v": "電力モニタリング機器の開発・製造、産業安全管制システム", "cth": "導入や協業について、お気軽にお問い合わせください。", "ctp": "製品導入、実証への参加、海外パートナーシップを歓迎します。", "ft": "© 2026 株式会社エナーインフラ", "ftaddr": "韓国 京畿道南楊州市榛接邑慶福大路425-80 慶福大学校 忠孝館4階6418号", "cur": "¥", "billBase": 7400, "billUnit": 1, "ns": "ソリューション", "n6": "理由", "n7": "市場", "wyh": "1kWhの差で、<br>電気料金が6,802ウォン上がります。", "wyp": "韓国の家庭用電気料金は階段のように上がります。でも、今何kWh使ったかは翌月の請求書が届くまで分かりません。", "wyjv": "+6,802ウォン", "wyjt": "たった1kWhの差 · 401kWhになった瞬間", "wy1": "第1段階", "wy2": "第2段階 · ウォン/kWh", "wy3": "第3段階 · ウォン/kWh", "wyc1": "400 → 401kWhになった瞬間、基本料金が1,600ウォンから7,300ウォンに変わります。", "wyc2v": "月1回", "wyc2": "今何kWh使ったかが分かるのは、請求書が届いたときだけです。", "wysrc": "韓国電力 住宅用(低圧)料金 · 春・秋・冬基準(7~8月は450kWhが境界) · 基本料金・電力量料金・気候環境・燃料費調整料金、付加価値税・電力基金を含む", "jnote": "夏(7~8月)は300kWh・450kWhを基準に判定します。", "mkh": "子どもが学んだ節約が、家まで届きます", "mkp": "教室の前の画面から、賃貸団地の各世帯、わが家の玄関横の分電盤まで。", "mk1t": "学校 · 教育庁", "mk1h": "今日、うちのクラスは電気をどれだけ使った?", "mk1p": "7インチの教室用画面と教育支援庁のダッシュボード。児童・生徒はクラスの電気を毎日見て、教育支援庁は管轄の学校をひと目で比べます。", "mk2t": "自治体 · 公共賃貸", "mk2h": "バウチャーを届けた家の電気の使い方が見えます", "mk2p": "バウチャー世帯の使用量表示、猛暑・寒波時のいつもと違う使用パターンの通知、事業成果を示す月次レポート。", "mk3t": "家庭 · 店舗", "mk3h": "分電盤カバーひとつで15分", "mk3p": "自分で設置して、今月の予想料金と段階料金の位置をいつでも確認できます。接続サービスは選択制です。", "mkl": "詳しく見る →", "k3u": "分", "k4u": "件", "jpnote": "※ 日本仕様の画面例です。"}, "en": {"np": "Product", "nc": "Company", "nn": "News", "nq": "Contact", "brand": "ENER INFRA", "n1": "Install", "n3": "Specs", "n4": "Japan", "h1": "Change the panel cover.<br>See your electricity.", "h1s": "POWERBOARD keeps this month's projected bill and your tariff tier on the breaker panel, always on. No rewiring, and no app to open.", "proto": "Prototype · shows the month-to-date bill · photo of the working unit", "c1": "Learn more", "c2": "Contact", "l1": "Current load", "l2": "This month", "l3": "Solar (planned)", "l4": "Projected bill", "tg1": "No rewiring", "tg2": "No app to open", "tg3": "Always-on screen", "lfk": "EVERYDAY", "lfh": "Saving starts<br>at a child's fingertips.", "lfp": "In all 9 trial homes with children, the kids saw the screen and were the first to unplug. No numbers needed: colour and a face tell them.", "s1k": "INSTALLATION", "s1h": "It takes as long as changing a cover.", "s1p": "No wire is cut. Remove the existing cover, clip on the sensor, fit POWERBOARD in its place.", "st1h": "Remove the cover", "st1p": "Unscrew the existing panel cover.", "st2h": "Clip the sensors", "st2p": "The clamp sensor (CT) goes around the wire. The wire stays untouched.", "st3h": "Fit POWERBOARD", "st3p": "Mount it in the same place and the screen turns on.", "s3k": "ALWAYS ON", "s3h": "Always on, without opening an app.", "s3p": "The screen lives on the panel. You see it in passing, and colour and a face tell you which tier you are in.", "j1": "Safe", "j1s": "Tier 1 · up to 200 kWh. You are on the lowest rate.", "j2": "Caution", "j2s": "Tier 2 · 201–400 kWh. The rate has gone up one step.", "j3": "Warning", "j3s": "Tier 3 · from 401 kWh. The highest rate and basic charge apply.", "k1": "Colour display", "k2": "Clamp-sensor metering", "k3": "Self-install", "k4": "Wires cut · rewiring", "s4h": "Specifications", "sp1": "Controller", "sp2": "Display", "sp3": "Current sensing", "sp4": "Time base", "sp5": "Board", "sp6": "Installation", "sp7": "Connectivity", "sp8": "Stage", "sp3v": "Clamp CT sensor · whole home, 1 channel · up to 100 A (per-circuit metering planned for 2028)", "sp6v": "Cover replacement · no rewiring", "sp7v": "Standalone · Wi-Fi connection optional", "sp8v": "20 prototypes · in daily use in 15 homes · KC certification under way", "s5h": "Generation and consumption on one screen.", "s5p": "The Japanese version is being designed to show solar output and consumption on one screen, following TEPCO tariff tiers.", "d1": "Generation · Solar", "d2": "Consumption", "r1": "Japan spec design · 100V", "r2": "Tokyo trial · PSE certification", "r3": "Sales with local partners", "s6k": "COMPANY", "s6h": "A company that makes electricity visible", "s6p": "EnerInfra builds devices that make power use immediately visible in homes and buildings that already exist. Circuit design, PCB, firmware and enclosure are developed in-house.", "s6p2": "Prototypes were completed under the Korean Ministry of Climate, Energy and Environment Eco-Startup programme (2026), and the company won an Excellence Award at the 2026 Eco-Startup GREEN IR DAY. Technical and business advisors are based in both Korea and Japan.", "s6p3": "EnerInfra has also been selected for programmes run by Korea Expressway Corporation, K-water and KORAIL, and for the energy public enterprise technology sharing programme (two KEPCO patents).", "co1": "Company", "co2": "CEO", "co3": "Founded", "co4": "Capital", "co5": "Business Reg. No.", "co6": "Corporate Reg. No.", "co7": "Address", "co8": "Business", "co1v": "EnerInfra Inc.", "co2v": "Wan Jae Yoo", "co3v": "2 July 2026", "co4v": "KRW 35,000,000", "co7v": "Rm 6418, Chunghyo Hall, Kyungbok University, 425-80 Gyeongbok-daero, Namyangju-si, Gyeonggi-do 12051, Korea", "co8v": "Power monitoring devices; industrial safety monitoring systems", "cth": "Interested in deploying or partnering? Get in touch.", "ctp": "Product deployment, field trials and overseas partnerships are all welcome.", "ft": "© 2026 EnerInfra Inc.", "ftaddr": "Rm 6418, Chunghyo Hall, Kyungbok University, 425-80 Gyeongbok-daero, Namyangju-si, Gyeonggi-do 12051, Korea", "cur": "$", "billBase": 36, "billUnit": 1, "ns": "Solutions", "n6": "Why", "n7": "Markets", "wyh": "One extra kWh adds KRW 6,802 to the bill.", "wyp": "Korean household tariffs rise in steps. Yet how many kWh you have used only shows up on next month's bill.", "wyjv": "+KRW 6,802", "wyjt": "Just 1 kWh more · the moment you reach 401 kWh", "wy1": "Tier 1", "wy2": "Tier 2 · KRW/kWh", "wy3": "Tier 3 · KRW/kWh", "wyc1": "At 400 → 401 kWh the basic charge jumps from KRW 1,600 to KRW 7,300.", "wyc2v": "Once a month", "wyc2": "The only time you learn your kWh is when the bill arrives.", "wysrc": "KEPCO residential (low-voltage) tariff · spring, autumn and winter (450 kWh is the boundary in July and August) · basic, energy, climate-environment and fuel-adjustment charges, VAT and power fund included", "jnote": "In July and August the thresholds move to 300 kWh and 450 kWh.", "mkh": "What children learn about saving comes home", "mkp": "From the screen at the front of the classroom to rental flats and the breaker panel by your own front door.", "mk1t": "Schools · education offices", "mk1h": "How much power did our class use today?", "mk1p": "A 7-inch classroom screen and an education-office dashboard. Pupils see their class's electricity every day; the education office compares its schools at a glance.", "mk2t": "Local government · public housing", "mk2h": "See how voucher households actually use electricity", "mk2p": "Usage for voucher households, alerts when use departs from the usual pattern in heatwaves or cold snaps, and monthly reports that show programme results.", "mk3t": "Homes · shops", "mk3h": "One panel cover, fifteen minutes", "mk3p": "Install it yourself and always see this month's projected bill and tariff tier. Connected services are optional.", "mkl": "Learn more →", "k3u": "min", "k4u": "", "jpnote": "※ Example of the Japanese-version screen."}};
 
 const P=new URLSearchParams(location.search);
 let LANG=['ko','ja','en'].includes(P.get('lang'))?P.get('lang'):(function(){try{const v=localStorage.getItem('ei_lang');return ['ko','ja','en'].includes(v)?v:'ko';}catch(e){return 'ko';}})();
@@ -743,11 +642,6 @@ function apply(lang){
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-t]').forEach(el=>{const v=d[el.dataset.t];if(v!==undefined)el.innerHTML=v;});
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
-  // 회로 목록
-  const cl=document.getElementById('clist');cl.innerHTML='';
-  d.circuits.forEach(([nm,kw,t])=>{
-    cl.insertAdjacentHTML('beforeend',`<div class="crow"><span class="nm">${nm}</span><span class="tr ${t==='g'?'g':''}"><i style="width:${Math.min(100,kw/1.5*100)}%"></i></span><span class="kw">${kw.toFixed(2)} kW</span></div>`);
-  });
   document.querySelectorAll('a[href*=".html"]').forEach(a=>{const h=a.getAttribute('href')||'';if(/^(https?:)?\/\//.test(h))return;const u=h.split('?')[0].split('#')[0];const hash=h.indexOf('#')>=0?h.slice(h.indexOf('#')):'';a.setAttribute('href',u+'?lang='+lang+hash);});
   document.querySelectorAll('a[href*=".html"]').forEach(a=>{const h=a.getAttribute('href')||'';if(/^(https?:)?\/\//.test(h))return;const u=h.split('?')[0].split('#')[0];const hash=h.indexOf('#')>=0?h.slice(h.indexOf('#')):'';a.setAttribute('href',u+'?lang='+lang+hash);});
   tick();
@@ -755,13 +649,6 @@ function apply(lang){
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.lang)));
 document.getElementById('burger').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
 document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
-
-/* SVG 차단기 */
-const g=document.getElementById('svgbk');
-for(let i=0;i<6;i++){
-  const x=40+i*41;const on=[0,1,3,4].includes(i);
-  g.insertAdjacentHTML('beforeend',`<rect x="${x}" y="40" width="34" height="60" rx="4" fill="#F7F8FA" stroke="#C3CAD3"/><rect x="${x+10}" y="50" width="14" height="22" rx="2" fill="${on?'#F2A31B':'#B7BEC8'}"/>`);
-}
 
 /* 데모 값 */
 let mon=265;

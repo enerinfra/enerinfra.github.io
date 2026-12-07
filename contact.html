@@ -372,6 +372,7 @@ body{letter-spacing:-.005em}
     </a>
     <nav class="nav" id="nav">
       <a href="product.html" data-t="n_product"></a>
+      <a href="solutions.html" data-t="n_sol"></a>
       <a href="company.html" data-t="n_company"></a>
       <a href="news.html" data-t="n_news"></a>
       <a href="contact.html" class="on" data-t="n_contact"></a>
@@ -390,10 +391,10 @@ body{letter-spacing:-.005em}
   <div class="wrap">
     <form class="form rv" action="https://formspree.io/f/FORMSPREE-ID" method="POST" id="cf">
       <div class="types">
-        <label><input type="radio" name="type" value="deploy" checked><span data-t="t1"></span></label>
-        <label><input type="radio" name="type" value="trial"><span data-t="t2"></span></label>
-        <label><input type="radio" name="type" value="partner"><span data-t="t3"></span></label>
-        <label><input type="radio" name="type" value="other"><span data-t="t4"></span></label>
+        <label><input type="radio" name="type" value="home" checked><span data-t="t1"></span></label>
+        <label><input type="radio" name="type" value="school"><span data-t="t2"></span></label>
+        <label><input type="radio" name="type" value="public"><span data-t="t3"></span></label>
+        <label><input type="radio" name="type" value="partner"><span data-t="t4"></span></label>
       </div>
       <div class="fld"><label data-t="f1"></label><input name="name" required></div>
       <div class="fld"><label data-t="f2"></label><input name="org"></div>
@@ -419,7 +420,7 @@ body{letter-spacing:-.005em}
 <script>
 try{ if("IntersectionObserver" in window){ document.documentElement.classList.add("js"); const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.1}); addEventListener("DOMContentLoaded",()=>document.querySelectorAll(".rv").forEach(el=>io.observe(el))); } }catch(e){}
 
-const I18N={"ko": {"brand": "에너인프라", "n_product": "제품", "n_company": "회사소개", "n_news": "소식", "n_contact": "문의", "ft": "© 2026 주식회사 에너인프라", "ftaddr": "경기도 남양주시 진접읍 경복대로 425-80, 경복대학교 충효관 4층 6418호", "cta_h": "도입과 협업, 편하게 문의해 주세요.", "cta_p": "제품 도입, 실증 참여, 해외 파트너십 모두 환영합니다.", "cta_b": "문의하기", "h1": "문의", "h1p": "어떤 이야기든 좋습니다. 보통 2영업일 안에 답합니다.", "t1": "제품 도입", "t2": "실증 참여", "t3": "파트너십", "t4": "기타", "f1": "이름", "f2": "회사·기관 (선택)", "f3": "이메일", "f4": "내용", "send": "보내기", "note": "보내주신 내용은 문의 응대 목적으로만 사용합니다."}, "ja": {"brand": "エナーインフラ", "n_product": "製品", "n_company": "会社紹介", "n_news": "ニュース", "n_contact": "お問い合わせ", "ft": "© 2026 株式会社エナーインフラ", "ftaddr": "韓国 京畿道南楊州市榛接邑慶福大路425-80 慶福大学校 忠孝館4階6418号", "cta_h": "導入や協業について、お気軽にお問い合わせください。", "cta_p": "製品導入、実証への参加、海外パートナーシップを歓迎します。", "cta_b": "お問い合わせ", "h1": "お問い合わせ", "h1p": "どんな内容でも結構です。通常2営業日以内にお返事します。", "t1": "製品導入", "t2": "実証参加", "t3": "パートナーシップ", "t4": "その他", "f1": "お名前", "f2": "会社・団体（任意）", "f3": "メール", "f4": "内容", "send": "送信", "note": "いただいた内容はお問い合わせ対応の目的にのみ使用します。"}, "en": {"brand": "ENERINFRA", "n_product": "Product", "n_company": "Company", "n_news": "News", "n_contact": "Contact", "ft": "© 2026 EnerInfra Inc.", "ftaddr": "Rm 6418, Chunghyo Hall, Kyungbok University, 425-80 Gyeongbok-daero, Namyangju-si, Gyeonggi-do 12051, Korea", "cta_h": "Interested in deploying or partnering? Get in touch.", "cta_p": "Product deployment, field trials and overseas partnerships are all welcome.", "cta_b": "Contact us", "h1": "Contact", "h1p": "Anything is welcome. We usually reply within two business days.", "t1": "Deployment", "t2": "Field trial", "t3": "Partnership", "t4": "Other", "f1": "Name", "f2": "Company / organisation (optional)", "f3": "Email", "f4": "Message", "send": "Send", "note": "Your message is used only to respond to your enquiry."}};
+const I18N={"ko": {"brand": "에너인프라", "n_product": "제품", "n_company": "회사소개", "n_news": "소식", "n_contact": "문의", "ft": "© 2026 주식회사 에너인프라", "ftaddr": "경기도 남양주시 진접읍 경복대로 425-80, 경복대학교 충효관 4층 6418호", "cta_h": "도입과 협업, 편하게 문의해 주세요.", "cta_p": "제품 도입, 실증 참여, 해외 파트너십 모두 환영합니다.", "cta_b": "문의하기", "h1": "문의", "h1p": "어떤 이야기든 좋습니다. 보통 2영업일 안에 답합니다.", "t1": "가정 · 점포", "t2": "학교 · 교육청", "t3": "지자체 · 공공", "t4": "제휴 · 기타", "f1": "이름", "f2": "회사·기관 (선택)", "f3": "이메일", "f4": "내용", "send": "보내기", "note": "보내주신 내용은 문의 응대 목적으로만 사용합니다.", "n_sol": "솔루션"}, "ja": {"brand": "エナーインフラ", "n_product": "製品", "n_company": "会社紹介", "n_news": "ニュース", "n_contact": "お問い合わせ", "ft": "© 2026 株式会社エナーインフラ", "ftaddr": "韓国 京畿道南楊州市榛接邑慶福大路425-80 慶福大学校 忠孝館4階6418号", "cta_h": "導入や協業について、お気軽にお問い合わせください。", "cta_p": "製品導入、実証への参加、海外パートナーシップを歓迎します。", "cta_b": "お問い合わせ", "h1": "お問い合わせ", "h1p": "どんな内容でも結構です。通常2営業日以内にお返事します。", "t1": "家庭 · 店舗", "t2": "学校 · 教育庁", "t3": "自治体 · 公共", "t4": "提携 · その他", "f1": "お名前", "f2": "会社・団体（任意）", "f3": "メール", "f4": "内容", "send": "送信", "note": "いただいた内容はお問い合わせ対応の目的にのみ使用します。", "n_sol": "ソリューション"}, "en": {"brand": "ENERINFRA", "n_product": "Product", "n_company": "Company", "n_news": "News", "n_contact": "Contact", "ft": "© 2026 EnerInfra Inc.", "ftaddr": "Rm 6418, Chunghyo Hall, Kyungbok University, 425-80 Gyeongbok-daero, Namyangju-si, Gyeonggi-do 12051, Korea", "cta_h": "Interested in deploying or partnering? Get in touch.", "cta_p": "Product deployment, field trials and overseas partnerships are all welcome.", "cta_b": "Contact us", "h1": "Contact", "h1p": "Anything is welcome. We usually reply within two business days.", "t1": "Homes · shops", "t2": "Schools · education", "t3": "Local government · public", "t4": "Partnership · other", "f1": "Name", "f2": "Company / organisation (optional)", "f3": "Email", "f4": "Message", "send": "Send", "note": "Your message is used only to respond to your enquiry.", "n_sol": "Solutions"}};
 function onLang(l){document.getElementById("langf").value=l;}
 
 const P=new URLSearchParams(location.search);
